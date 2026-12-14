@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace Conecta — Compra Rápida para Profesionales</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body data-page="profesionales">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- HEADER COMÚN -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Marketplace Conecta - Inicio">
+        <span class="brand-mark" aria-hidden="true">MC</span>
+        <span class="brand-name">Marketplace Conecta</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link" aria-current="page">Profesionales</a></li>
+          <li><a href="./adultos.html" class="nav-link">Modo Fácil</a></li>
+          <li><a href="./vendedores.html" class="nav-link">Vendedores</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline-light" id="btn-font-size" aria-pressed="false" title="Aumentar tamaño de texto">
+          A+
+        </button>
+        <button type="button" class="btn btn-outline-light" id="btn-toggle-ai" aria-pressed="false">
+          Desactivar IA
+        </button>
+        <button type="button" class="btn btn-accent js-human-support">
+          Soporte humano
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- HERO CON BUSCADOR Y FILTROS -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero-eyebrow">Vista para profesionales con poco tiempo</p>
+        <h1 id="hero-title">Compra en segundos, sin costos ocultos ni doble cobro</h1>
+        <p class="hero-subtitle">
+          Todos los precios incluyen envío garantizado. Paga en un clic con protección automática contra cargos duplicados.
+        </p>
+
+        <form class="search-panel" id="search-form" role="search" aria-label="Buscar productos rápidos">
+          <div class="search-row">
+            <label for="search-input" class="sr-only">Buscar producto</label>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Ej. teclado ergonómico, monitor portátil, cafetera..."
+              autocomplete="off"
+            >
+            <label for="filter-select" class="sr-only">Filtrar por prioridad</label>
+            <select id="filter-select" class="filter-select">
+              <option value="todos">Todos los envíos</option>
+              <option value="hoy">Entrega hoy</option>
+              <option value="24h">Entrega 24h</option>
+              <option value="devolucion">Devolución gratis</option>
+            </select>
+            <button type="submit" class="btn btn-accent">Buscar</button>
+          </div>
+          <p class="search-hint">Búsqueda instantánea sin recarga · Precios finales con envío incluido</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3 TARJETAS EN FILA -->
+    <section class="section" aria-labelledby="catalogo-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="catalogo-title">Selección rápida con envío incluido</h2>
+          <span class="ai-status-pill" data-ai-pill>IA activa: orden inteligente</span>
+        </div>
+
+        <div class="cards-grid" id="cards-container">
+          <!-- Tarjeta 1 -->
+          <article class="card" data-title="teclado mecánico ergonómico inalámbrico" data-tags="hoy devolucion">
+            <div class="card-top">
+              <span class="badge badge-secondary">Entrega hoy</span>
+              <span class="badge badge-accent">Devolución gratis</span>
+            </div>
+            <h3 class="card-title">Teclado Ergonómico Inalámbrico</h3>
+            <p class="card-desc">Conexión multidispositivo Bluetooth y batería de 60 días para jornadas intensas.</p>
+            <div class="price-box">
+              <p class="price-total">$89.00 <span class="price-note">Total con envío incluido</span></p>
+              <p class="price-breakdown">Producto $82.00 + Envío garantizado $7.00 (Sin cargos extra)</p>
+            </div>
+            <div class="card-actions">
+              <button
+                type="button"
+                class="btn btn-accent btn-block js-one-click-pay"
+                data-product="Teclado Ergonómico Inalámbrico"
+                data-price="$89.00"
+              >
+                Pagar 1 clic ($89.00)
+              </button>
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm js-why-btn"
+                aria-expanded="false"
+                aria-controls="why-p1-1"
+              >
+                Ver por qué
+              </button>
+            </div>
+            <div id="why-p1-1" class="why-panel" hidden>
+              <strong>Transparencia IA:</strong> Recomendado por su tiempo de entrega menor a 6 horas, 98% de reseñas verificadas y política de devolución sin costo.
+            </div>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="card" data-title="monitor portátil usb-c 15.6 pulgadas" data-tags="24h devolucion">
+            <div class="card-top">
+              <span class="badge badge-secondary">Entrega 24h</span>
+              <span class="badge badge-accent">Devolución gratis</span>
+            </div>
+            <h3 class="card-title">Monitor Portátil USB-C 15.6"</h3>
+            <p class="card-desc">Panel IPS Full HD antirreflejo con funda magnética para trabajo híbrido.</p>
+            <div class="price-box">
+              <p class="price-total">$164.00 <span class="price-note">Total con envío incluido</span></p>
+              <p class="price-breakdown">Producto $155.00 + Envío asegurado $9.00 (Sin cargos extra)</p>
+            </div>
+            <div class="card-actions">
+              <button
+                type="button"
+                class="btn btn-accent btn-block js-one-click-pay"
+                data-product="Monitor Portátil USB-C 15.6"
+                data-price="$164.00"
+              >
+                Pagar 1 clic ($164.00)
+              </button>
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm js-why-btn"
+                aria-expanded="false"
+                aria-controls="why-p1-2"
+              >
+                Ver por qué
+              </button>
+            </div>
+            <div id="why-p1-2" class="why-panel" hidden>
+              <strong>Transparencia IA:</strong> Seleccionado por mejor relación precio-calidad en tu historial reciente y stock verificado en almacén cercano.
+            </div>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="card" data-title="cafetera espresso compacta de oficina" data-tags="hoy">
+            <div class="card-top">
+              <span class="badge badge-secondary">Entrega hoy</span>
+              <span class="badge badge-neutral">Garantía 2 años</span>
+            </div>
+            <h3 class="card-title">Cafetera Espresso Compacta</h3>
+            <p class="card-desc">Calentamiento en 25 segundos y apagado automático para escritorios pequeños.</p>
+            <div class="price-box">
+              <p class="price-total">$112.00 <span class="price-note">Total con envío incluido</span></p>
+              <p class="price-breakdown">Producto $106.00 + Envío expreso $6.00 (Sin cargos extra)</p>
+            </div>
+            <div class="card-actions">
+              <button
+                type="button"
+                class="btn btn-accent btn-block js-one-click-pay"
+                data-product="Cafetera Espresso Compacta"
+                data-price="$112.00"
+              >
+                Pagar 1 clic ($112.00)
+              </button>
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm js-why-btn"
+                aria-expanded="false"
+                aria-controls="why-p1-3"
+              >
+                Ver por qué
+              </button>
+            </div>
+            <div id="why-p1-3" class="why-panel" hidden>
+              <strong>Transparencia IA:</strong> Priorizado por baja tasa de devoluciones (1.2%) y despacho inmediato desde vendedor local certificado.
+            </div>
+          </article>
+        </div>
+
+        <p id="search-empty-msg" class="empty-state" hidden>
+          No se encontraron productos con ese filtro. Prueba limpiar la búsqueda.
+        </p>
+      </div>
+    </section>
+
+    <!-- MÓDULOS INFERIORES: SEGUIMIENTO + COMPARADOR IA -->
+    <section class="section section-alt" aria-labelledby="modulos-p1-title">
+      <div class="container">
+        <h2 id="modulos-p1-title" class="sr-only">Seguimiento de pedidos y Comparador IA</h2>
+        <div class="modules-grid">
+          <!-- Módulo 1: Seguimiento de pedidos -->
+          <article class="module-card" aria-labelledby="tracking-title">
+            <div class="module-header">
+              <h3 id="tracking-title">Seguimiento de pedidos en vivo</h3>
+              <span class="badge badge-accent">Pedido #MC-4821</span>
+            </div>
+            <p class="module-subtitle">Auriculares con Cancelación de Ruido · Llegada estimada: hoy, 16:30</p>
+
+            <ol class="tracking-steps" aria-label="Estado del pedido">
+              <li class="step step-done">
+                <span class="step-dot" aria-hidden="true">1</span>
+                <div>
+                  <strong>Pago único confirmado</strong>
+                  <p>Sin cargos duplicados · Recibo enviado</p>
+                </div>
+              </li>
+              <li class="step step-done">
+                <span class="step-dot" aria-hidden="true">2</span>
+                <div>
+                  <strong>En reparto local</strong>
+                  <p>Repartidor a 2.4 km de tu dirección</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step-dot" aria-hidden="true">3</span>
+                <div>
+                  <strong>Entregado</strong>
+                  <p>Requiere código PIN de seguridad</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="module-footer">
+              <button type="button" class="btn btn-secondary" id="btn-easy-return">
+                Iniciar devolución en 1 paso
+              </button>
+              <button type="button" class="btn btn-ghost js-human-support">
+                Soporte humano
+              </button>
+            </div>
+            <p id="return-feedback" class="inline-feedback" role="status" aria-live="polite"></p>
+          </article>
+
+          <!-- Módulo 2: Comparador IA -->
+          <article class="module-card ai-module" id="ai-comparator" aria-labelledby="comparator-title">
+            <div class="module-header">
+              <h3 id="comparator-title">Comparador IA Transparente</h3>
+              <span class="badge badge-secondary" data-ai-badge>IA Activa</span>
+            </div>
+
+            <div class="ai-content">
+              <p class="module-subtitle" id="comparator-summary">
+                Mejor equilibrio actual: <strong>Teclado Ergonómico ($89.00 envío incl.)</strong> por entrega el mismo día y devolución gratuita.
+              </p>
+
+              <div class="criteria-controls" id="criteria-panel" hidden>
+                <label for="ai-criteria-select">Prioridad del comparador:</label>
+                <select id="ai-criteria-select" class="filter-select">
+                  <option value="rapidez">Entrega más rápida</option>
+                  <option value="precio">Menor precio total (envío incl.)</option>
+                  <option value="calidad">Menor tasa de devoluciones</option>
+                </select>
+              </div>
+
+              <div class="table-wrap">
+                <table class="comparison-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Producto</th>
+                      <th scope="col">Total (envío incl.)</th>
+                      <th scope="col">Entrega</th>
+                      <th scope="col">Devolución</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Teclado Ergonómico</td>
+                      <td>$89.00</td>
+                      <td>Hoy</td>
+                      <td>Gratis 30d</td>
+                    </tr>
+                    <tr>
+                      <td>Monitor Portátil</td>
+                      <td>$164.00</td>
+                      <td>24h</td>
+                      <td>Gratis 30d</td>
+                    </tr>
+                    <tr>
+                      <td>Cafetera Compacta</td>
+                      <td>$112.00</td>
+                      <td>Hoy</td>
+                      <td>Gratis 15d</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="module-footer">
+                <button type="button" class="btn btn-secondary" id="btn-adjust-criteria" aria-expanded="false" aria-controls="criteria-panel">
+                  Ajustar criterios
+                </button>
+                <button type="button" class="btn btn-ghost js-why-btn" aria-expanded="false" aria-controls="why-comparator">
+                  Ver por qué
+                </button>
+              </div>
+
+              <div id="why-comparator" class="why-panel" hidden>
+                <strong>Cómo decide la IA:</strong> Compara únicamente el precio final con envío incluido, el tiempo real de entrega y el porcentaje histórico de devoluciones. No usa anuncios pagados.
+              </div>
+            </div>
+
+            <div class="ai-disabled-notice" hidden>
+              <p>Has desactivado el Comparador IA. Puedes consultar la tabla manual de productos o reactivar la IA cuando lo desees.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER COMÚN -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Marketplace Conecta</p>
+        <p class="footer-text">Precios transparentes con envío incluido, devoluciones simples y control total del usuario.</p>
+      </div>
+      <nav aria-label="Enlaces del pie de página">
+        <ul class="footer-links">
+          <li><a href="./index.html">Profesionales</a></li>
+          <li><a href="./adultos.html">Modo Fácil</a></li>
+          <li><a href="./vendedores.html">Vendedores</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="btn btn-accent js-human-support">Hablar con soporte humano</button>
+    </div>
+  </footer>
+
+  <!-- MODAL SOPORTE HUMANO -->
+  <div class="modal-backdrop" id="support-modal" role="dialog" aria-modal="true" aria-labelledby="support-modal-title" hidden>
+    <div class="modal-box">
+      <h2 id="support-modal-title">Soporte Humano Directo</h2>
+      <p>Un asesor real de Marketplace Conecta te atenderá sin bots ni menús interminables.</p>
+      <ul class="support-list">
+        <li><strong>Teléfono gratuito:</strong> 0800-555-0199 (24/7)</li>
+        <li><strong>Tiempo medio de respuesta:</strong> menos de 2 minutos</li>
+      </ul>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-accent" id="btn-request-call">Solicitar llamada ahora</button>
+        <button type="button" class="btn btn-secondary" id="btn-close-modal">Cerrar</button>
+      </div>
+      <p id="support-feedback" class="inline-feedback" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="sr-only" id="global-live-region" role="status" aria-live="polite"></div>
+</body>
+</html>
